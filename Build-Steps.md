@@ -1,6 +1,6 @@
 # This is to outline how to build libcurl
 
-## Mac (tested on 10.13.2 with MacPorts 2.4.2)
+## macOS (tested on 10.13.2 with MacPorts 2.4.2)
 
 ### Pre requisites
 * pkgconfig 
