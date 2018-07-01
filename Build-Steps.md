@@ -13,6 +13,7 @@
 once those are installed, checkout the libucl repo, cd into the root of the project and run
 
 `./autogen.sh`
+`./configure`
 
 `make` or to use all cores `make -j$(sysctl -n hw.ncpu)`
 
